@@ -4,6 +4,8 @@ A Claude skill that color-codes macOS folders and puts a symbol or emoji on them
 
 It uses the folder customization introduced in macOS 26 Tahoe: a tint taken from a Finder tag color, plus an SF Symbol or emoji drawn on the folder icon.
 
+![Finder folders in seven colors, each with an embossed SF Symbol](images/folderstyle-symbols.png)
+
 ## Requirements
 
 - macOS 26 (Tahoe) or later for the folders you want to style
