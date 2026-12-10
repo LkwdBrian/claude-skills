@@ -38,6 +38,9 @@ IRREGULAR = {
     "children": "child", "men": "man", "women": "woman", "feet": "foot", "teeth": "tooth",
     "mice": "mouse", "people": "person", "lives": "life", "wives": "wife", "knives": "knife",
     "better": "good", "best": "good", "worse": "bad", "worst": "bad",
+    "an": "a", "my": "i", "me": "i", "him": "he", "his": "he", "her": "she", "hers": "she",
+    "us": "we", "our": "we", "ours": "we", "their": "they", "theirs": "they", "them": "they",
+    "your": "you", "yours": "you", "its": "it", "these": "this", "those": "that",
     "more": "much", "most": "much", "less": "little", "least": "little",
 }
 SPECIAL = {"won't": ["will", "not"], "can't": ["can", "not"], "shan't": ["shall", "not"],
@@ -78,6 +81,8 @@ def stems(w):
         need = 2 if suf in ("s", "es") else 3
         if w.endswith(suf) and len(w) - len(suf) >= need:
             st = w[: -len(suf)]
+            if suf in ("d", "r", "st") and not st.endswith("e"):
+                continue
             out.append(st)
             if suf == "ing":
                 out.append(st + "e")

@@ -22,3 +22,10 @@ python3 -I scripts/check_words.py --wordlist mylist.txt draft.txt
 ```
 
 One word per line, or comma separated. Lines may carry `#` comments.
+
+## What is in the files
+
+- `wordlist.txt`: NGSL ranks 1 to 1000 (1,000 lemmas). Regular forms are accepted by the checker.
+- `extras.txt`: the NGSL supplementary words (days, months, number words and their forms). Delete this file for a stricter 1,000-word check.
+
+Names at the start of a sentence are flagged even with `--relaxed`, since the checker cannot tell them from other words. Reword so the name comes later, or check the miss by eye.

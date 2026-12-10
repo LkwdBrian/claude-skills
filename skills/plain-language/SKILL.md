@@ -46,4 +46,4 @@ If `references/wordlist.txt` is missing, see `references/README.md`. Without the
 
 User: `/plain` What is photosynthesis?
 
-Reply: Plants make their own food. They take in light from the sun, water from the ground, and air. Then they turn these into sugar. The sugar is the food. The plant also gives off the part of air that we need to live. So when you see a green tree, think of a small kitchen that runs on sunlight.
+Reply: Plants make their own food. They take in light, water and air. Then they use the light to turn the water and air into food. The plant also gives off the part of air that we need to live. So when you see a green tree, it is hard at work, making food all day.

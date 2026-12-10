@@ -8,6 +8,7 @@ Public, free-to-use skills for Claude. Each skill is a folder with a `SKILL.md` 
 |---|---|---|
 | [styleshift](skills/styleshift) | Switches a conversation into a named creative writing style with strict structural rules: Yoda, sonnet, play, Seuss, haiku, limerick, epic, noir, Hemingway | `/mode list`, `/haiku`, `/normal` |
 | [folderstyle](skills/folderstyle) | Sets a Finder tint and an SF Symbol or emoji on macOS Tahoe folders | "Create folders for my taxes and color-code them" |
+| [plain-language](skills/plain-language) | Writes or rewrites text using only the 1,000 most common English words and checks it with a script | "/plain explain how vaccines work" |
 
 More skills are tracked as [issues](../../issues?q=label%3Anew-skill).
 

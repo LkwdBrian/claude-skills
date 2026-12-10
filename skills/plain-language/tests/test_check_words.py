@@ -26,7 +26,7 @@ class CheckWords(unittest.TestCase):
 
     def test_unlisted_word_fails_with_line(self):
         _, missing, _ = run("The boy can go home.\nHe saw an elephant.")
-        self.assertEqual(sorted(missing), ["an", "elephant"])
+        self.assertEqual(sorted(missing), ["elephant"])
         self.assertEqual(missing["elephant"], [2])
 
     def test_regular_forms(self):
@@ -43,6 +43,18 @@ class CheckWords(unittest.TestCase):
         self.assertEqual(missing, {})
         self.assertEqual(forms["children"], "child")
         self.assertEqual(forms["went"], "go")
+
+    def test_pronouns_and_articles(self):
+        w = WORDS | {"you", "they", "this", "a"}
+        _, missing, _ = cw.check("Your dog and their dog see an old dog. These are good.", w | {"old"})
+        self.assertEqual(missing, {})
+
+    def test_loose_suffixes_rejected(self):
+        # "your" must not pass as "you"+r, "server" is flagged as a derived form to review
+        _, missing, _ = cw.check("your", {"you"})
+        self.assertEqual(missing, {})  # via pronoun table
+        _, missing, _ = cw.check("hunter", {"hun"})
+        self.assertEqual(sorted(missing), ["hunter"])
 
     def test_exact_mode_rejects_forms(self):
         _, missing, _ = run("The dogs walked.", exact=True)

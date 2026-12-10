@@ -4,7 +4,7 @@
 usage: build_wordlist.py NGSL_12_stats.csv [--top 1000] [--sup SUP_lemmatized.csv] [--out PATH]
 
 Takes the first column named like "lemma" or "word" (else the first column),
-keeps the first N rows in file order (the file is sorted by rank), lowercases,
+keeps the first N rows (every column of the supplementary file) in file order (the file is sorted by rank), lowercases,
 drops duplicates, and writes one word per line with an attribution header.
 """
 import argparse
@@ -20,7 +20,7 @@ HEADER = """# Top {n} words of the New General Service List (NGSL) 1.2
 """
 
 
-def read_words(path):
+def read_words(path, all_cols=False):
     with open(path, encoding="utf-8-sig", newline="") as f:
         rows = [r for r in csv.reader(f) if r and any(c.strip() for c in r)]
     col = 0
@@ -34,8 +34,9 @@ def read_words(path):
         rows = rows[1:]
     out = []
     for r in rows:
-        if len(r) > col:
-            w = r[col].strip().lower()
+        cells = r if all_cols else r[col : col + 1]
+        for c in cells:
+            w = c.strip().lower()
             if w.isalpha():
                 out.append(w)
     return out
@@ -56,7 +57,7 @@ def main():
         f.write(HEADER.format(n=a.top) + "\n".join(words) + "\n")
     print(f"wrote {len(words)} words to {a.out}")
     if a.sup:
-        extra = [w for w in dict.fromkeys(read_words(a.sup)) if w not in set(words)]
+        extra = [w for w in dict.fromkeys(read_words(a.sup, all_cols=True)) if w not in set(words)]
         p = os.path.join(os.path.dirname(os.path.abspath(a.out)), "extras.txt")
         with open(p, "w", encoding="utf-8") as f:
             f.write(HEADER.format(n="supplementary").replace("Top supplementary words of", "Supplementary words of") + "\n".join(extra) + "\n")
