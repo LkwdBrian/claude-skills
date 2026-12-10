@@ -1,0 +1,14 @@
+name: check-skills
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate skills
+        run: scripts/check-skills.sh
+      - name: Package skills
+        run: scripts/package.sh
