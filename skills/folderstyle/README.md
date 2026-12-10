@@ -14,11 +14,15 @@ It uses the folder customization introduced in macOS 26 Tahoe: a tint taken from
 
 ## Install
 
-Claude Code (personal skill):
+Claude Code, from the collection repo:
 
 ```
-git clone https://github.com/LkwdBrian/folderstyle ~/.claude/skills/folderstyle
+git clone https://github.com/LkwdBrian/claude-skills
+cd claude-skills
+scripts/install.sh folderstyle
 ```
+
+Claude Desktop: download `folderstyle.zip` from the Releases page, or run `scripts/package.sh folderstyle` and upload `dist/folderstyle.zip`. The zip embeds the helper script inside SKILL.md.
 
 Then ask Claude to create or organize some folders, or call the script yourself.
 

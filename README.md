@@ -1,0 +1,50 @@
+# Claude Skills by So Wired Productions
+
+Public, free-to-use skills for Claude. Each skill is a folder with a `SKILL.md` and, where needed, helper scripts. They work in Claude Code and, uploaded as zips, in Claude Desktop.
+
+## Skills
+
+| Skill | What it does | Trigger examples |
+|---|---|---|
+| [styleshift](skills/styleshift) | Switches a conversation into a named creative writing style with strict structural rules: Yoda, sonnet, play, Seuss, haiku, limerick, epic, noir, Hemingway | `/mode list`, `/haiku`, `/normal` |
+| [folderstyle](skills/folderstyle) | Sets a Finder tint and an SF Symbol or emoji on macOS Tahoe folders | "Create folders for my taxes and color-code them" |
+
+More skills are tracked as [issues](../../issues?q=label%3Anew-skill).
+
+## Install
+
+### Claude Code
+
+```
+git clone https://github.com/LkwdBrian/claude-skills
+cd claude-skills
+scripts/install.sh              # link every skill into ~/.claude/skills
+scripts/install.sh folderstyle  # or just one
+```
+
+Set `CLAUDE_SKILLS_DIR` to install somewhere else. `git pull` updates linked skills.
+
+### Claude Desktop and claude.ai
+
+Download a zip from the [Releases](../../releases) page, or build them yourself with `scripts/package.sh` (zips land in `dist/`). Then upload the zip under Settings, Skills. Uploading skills may depend on your plan and organization settings.
+
+## Repository layout
+
+```
+skills/<name>/SKILL.md     the skill itself
+skills/<name>/scripts/     helper scripts the skill runs
+skills/<name>/README.md    human-facing docs for that skill
+scripts/check-skills.sh    validation, run in CI on every push and pull request
+scripts/package.sh         builds upload zips into dist/
+scripts/install.sh         links skills into Claude Code
+```
+
+## Contributing
+
+Open an issue first for a new skill or a larger change. Before a pull request, run `scripts/check-skills.sh`. A skill must be useful to a stranger: no personal data, employer details or machine-specific paths. Ask for those at first use instead.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Not affiliated with Apple or Anthropic.
+
+Built and maintained by [Brian Cosgrove](https://www.sowired.info), So Wired Productions.
