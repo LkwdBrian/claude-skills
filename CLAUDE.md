@@ -31,3 +31,17 @@ scripts/                    check-skills.sh, package.sh, install.sh
 - No em dashes or double hyphens mid-sentence.
 - Avoid: delve, straightforward, nuanced, groundbreaking, transformative, game-changing, leverage (as a verb), seamlessly, robust, comprehensive, and filler such as "it's worth noting" or "in conclusion".
 - `check-skills.sh` reports these as warnings. Existing styleshift text still has em dashes; clean them up when editing a file.
+
+## Cloud build sessions
+
+Skills are built in Claude Code cloud sessions or project threads. Start one with `/build-skill <issue number>`. If the command is missing, read `.claude/commands/build-skill.md` and follow it by hand. Setup and kickoff prompts are in `docs/cloud-builds.md`.
+
+- Work from the roadmap issue (#32). Build only the issue you were given. Never reorder the roadmap.
+- Branch `build/<skill>` from main. Never push to main. Open a pull request and leave the merge to the maintainer.
+- A cloud session cannot push tags. Say in the pull request that `<skill>/vX.Y.Z` is still to be tagged. Use `Refs #N`, not `Closes #N`, until the tag exists.
+- `gh pr` and `gh issue` fail here because GraphQL is blocked. Use `gh api repos/LkwdBrian/claude-skills/...` (`pulls`, `issues/N`, `issues/N/comments`).
+- Source material that is not in the repo or the issue (an existing SKILL.md, a prompt, a sample) is a blocker. Comment on the issue with what is missing and stop. Do not rebuild it from memory.
+- Examples and tests use invented data only. Before every commit, scan the diff for names, addresses, handles, employers and private paths.
+- Python helpers are stdlib only. For dev checks, `pip install reportlab pypdf playwright` if an import fails. For browser tests use the preinstalled Chrome: `chromium.launch(executable_path=os.environ["CHROME_PATH"])`.
+- Hosts outside the package registries need the environment allowlist (see `docs/cloud-builds.md`). A 403 from a blocked host is not a bug in the skill. Say which host is needed and stop that step.
+- Done means: `scripts/check-skills.sh` passes, `scripts/package.sh <skill>` builds a zip that lists SKILL.md, tests pass, three realistic prompts are written down with what was checked, and the pull request describes assumptions and anything that needs a manual check on a real device.
