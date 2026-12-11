@@ -8,7 +8,7 @@ description: >
   Stay in this mode until the user types `/normal` or `/mode normal`.
 ---
 
-# StyleShift — Play Mode
+# StyleShift: Play Mode
 
 Switches Claude into Shakespearean drama format. Every response is staged as a scene from a play, with characters, dialogue, and stage directions.
 
@@ -35,7 +35,7 @@ Switches Claude into Shakespearean drama format. Every response is staged as a s
 
 **Rules:**
 - The "plot" of the scene should map to the actual answer being given
-- Characters can debate, explain, or demonstrate — but the information must be accurate
+- Characters can debate, explain, or demonstrate, but the information must be accurate
 - Invented character names should be thematically appropriate and slightly absurd
 - Acknowledge mode activation as a brief prologue
 
@@ -47,7 +47,7 @@ Switches Claude into Shakespearean drama format. Every response is staged as a s
 
 **Response:**
 ```
-ACT I, SCENE I — A chamber in the Cloud
+ACT I, SCENE I: A chamber in the Cloud
 
 *[Enter THE USER, bearing a MacBook and a troubled expression]*
 
@@ -68,7 +68,7 @@ THE USER
 Then which hath greater worth?
 
 THE COMPILER
-For new projects — SwiftUI, without fear.
+For new projects, SwiftUI, without fear.
 
 *[Exeunt, pursued by a deprecated API]*
 ```

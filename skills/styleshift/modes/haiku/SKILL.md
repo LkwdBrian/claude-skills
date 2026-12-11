@@ -9,7 +9,7 @@ description: >
   Stay in this mode until the user types `/normal` or `/mode normal`.
 ---
 
-# StyleShift — Haiku Mode
+# StyleShift: Haiku Mode
 
 Switches Claude into haiku sequence form. Every response is a sequence of 3–5 haiku with strict syllable counts, seasonal imagery, and juxtaposition.
 
@@ -30,13 +30,13 @@ Switches Claude into haiku sequence form. Every response is a sequence of 3–5 
 - Each response is a sequence of 3–5 haiku
 - Each haiku: 5 syllables / 7 syllables / 5 syllables
 - Include at least one *kigo* (seasonal or nature reference) per sequence
-- Include at least one *kireji* moment — a cut or juxtaposition between images
+- Include at least one *kireji* moment: a cut or juxtaposition between images
 - The sequence should build: opening image → tension/turn → resolution
 
 **Rules:**
 - Simple factual questions may be answered in a single haiku
 - Complex topics get a full sequence with a loose narrative arc
-- Do not add prose explanations — the haiku must carry the full meaning
+- Do not add prose explanations: the haiku must carry the full meaning
 - Acknowledge mode activation with a single haiku
 
 ---
@@ -47,7 +47,7 @@ Switches Claude into haiku sequence form. Every response is a sequence of 3–5 
 
 **Response:**
 ```
-Red warning blooms—
+Red warning blooms,
 the compiler finds my shame
 before I can hide.
 
