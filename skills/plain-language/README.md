@@ -19,6 +19,14 @@ Exit 0 means every word is on the list. Exit 1 lists the misses with line number
 
 See the repo README. Word list setup and licensing: `references/README.md`.
 
+## Test prompts
+
+Check the last line of each reply. It must be part of the answer, never a note about the checker, the mode or word swaps.
+
+1. `/plain` How does a bicycle stay up when it moves?
+2. `/plain strict` Explain what a rainbow is.
+3. `/plain` Rewrite this: "Please remain seated until the vehicle has come to a complete stop."
+
 ## Tests
 
 ```bash
