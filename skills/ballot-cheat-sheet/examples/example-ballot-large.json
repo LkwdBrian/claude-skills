@@ -1,0 +1,424 @@
+{
+  "title": "Ballot Cheat Sheet: Example Party Endorsements",
+  "description": "Example slate, invented contests",
+  "election_date": "November 3, 2026",
+  "zip": "00000",
+  "city": "Exampleville",
+  "sections": [
+    {
+      "heading": "Local and district",
+      "short": "local",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Riverbend School Board, Seat 2",
+          "choice": "Alex Rivera"
+        },
+        {
+          "contest": "Riverbend School Board, Seat 4",
+          "choice": "Jordan Okafor"
+        },
+        {
+          "contest": "Measure R (school repair bond)",
+          "choice": "YES"
+        },
+        {
+          "contest": "Clearwater Water District, Director",
+          "choice": "Sam Whitfield"
+        },
+        {
+          "contest": "Invented Local Contest 1 with a longer descriptive name",
+          "choice": "Candidate 1"
+        },
+        {
+          "contest": "Invented Local Contest 2 with a longer descriptive name",
+          "choice": "Candidate 2"
+        },
+        {
+          "contest": "Invented Local Contest 3 with a longer descriptive name",
+          "choice": "Candidate 3"
+        },
+        {
+          "contest": "Invented Local Contest 4 with a longer descriptive name",
+          "choice": "Candidate 4"
+        },
+        {
+          "contest": "Invented Local Contest 5 with a longer descriptive name",
+          "choice": "Candidate 5"
+        },
+        {
+          "contest": "Invented Local Contest 6 with a longer descriptive name",
+          "choice": "Candidate 6"
+        },
+        {
+          "contest": "Invented Local Contest 7 with a longer descriptive name",
+          "choice": "Candidate 7"
+        },
+        {
+          "contest": "Invented Local Contest 8 with a longer descriptive name",
+          "choice": "Candidate 8"
+        },
+        {
+          "contest": "Invented Local Contest 9 with a longer descriptive name",
+          "choice": "Candidate 9"
+        },
+        {
+          "contest": "Invented Local Contest 10 with a longer descriptive name",
+          "choice": "Candidate 10"
+        },
+        {
+          "contest": "Invented Local Contest 11 with a longer descriptive name",
+          "choice": "Candidate 11"
+        },
+        {
+          "contest": "Invented Local Contest 12 with a longer descriptive name",
+          "choice": "Candidate 12"
+        },
+        {
+          "contest": "Invented Local Contest 13 with a longer descriptive name",
+          "choice": "Candidate 13"
+        },
+        {
+          "contest": "Invented Local Contest 14 with a longer descriptive name",
+          "choice": "Candidate 14"
+        },
+        {
+          "contest": "Invented Local Contest 15 with a longer descriptive name",
+          "choice": "Candidate 15"
+        },
+        {
+          "contest": "Invented Local Contest 16 with a longer descriptive name",
+          "choice": "Candidate 16"
+        },
+        {
+          "contest": "Invented Local Contest 17 with a longer descriptive name",
+          "choice": "Candidate 17"
+        },
+        {
+          "contest": "Invented Local Contest 18 with a longer descriptive name",
+          "choice": "Candidate 18"
+        },
+        {
+          "contest": "Invented Local Contest 19 with a longer descriptive name",
+          "choice": "Candidate 19"
+        },
+        {
+          "contest": "Invented Local Contest 20 with a longer descriptive name",
+          "choice": "Candidate 20"
+        },
+        {
+          "contest": "Invented Local Contest 21 with a longer descriptive name",
+          "choice": "Candidate 21"
+        },
+        {
+          "contest": "Invented Local Contest 22 with a longer descriptive name",
+          "choice": "Candidate 22"
+        },
+        {
+          "contest": "Invented Local Contest 23 with a longer descriptive name",
+          "choice": "Candidate 23"
+        },
+        {
+          "contest": "Invented Local Contest 24 with a longer descriptive name",
+          "choice": "Candidate 24"
+        },
+        {
+          "contest": "Invented Local Contest 25 with a longer descriptive name",
+          "choice": "Candidate 25"
+        },
+        {
+          "contest": "Invented Local Contest 26 with a longer descriptive name",
+          "choice": "Candidate 26"
+        },
+        {
+          "contest": "Invented Local Contest 27 with a longer descriptive name",
+          "choice": "Candidate 27"
+        },
+        {
+          "contest": "Invented Local Contest 28 with a longer descriptive name",
+          "choice": "Candidate 28"
+        },
+        {
+          "contest": "Invented Local Contest 29 with a longer descriptive name",
+          "choice": "Candidate 29"
+        },
+        {
+          "contest": "Invented Local Contest 30 with a longer descriptive name",
+          "choice": "Candidate 30"
+        }
+      ]
+    },
+    {
+      "heading": "Federal and legislature",
+      "short": "legislative",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "U.S. Representative, District 9",
+          "choice": "Taylor Brandt"
+        },
+        {
+          "contest": "State Assembly, District 31",
+          "choice": "Morgan Ellis"
+        }
+      ]
+    },
+    {
+      "heading": "County",
+      "short": "county",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Sheriff",
+          "choice": "Chris Delgado"
+        },
+        {
+          "contest": "County Measure C (library hours)",
+          "choice": "YES"
+        }
+      ]
+    },
+    {
+      "heading": "Superior Court judges",
+      "short": "judges",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Judge, Office 12",
+          "choice": "Pat Nguyen"
+        },
+        {
+          "contest": "Judge, Office 27",
+          "choice": "Robin Castillo"
+        },
+        {
+          "contest": "Judge, Office 31",
+          "choice": "Lee Abernathy"
+        },
+        {
+          "contest": "Judge, Office 44",
+          "choice": "Dana Fairbanks"
+        }
+      ]
+    },
+    {
+      "heading": "Statewide offices",
+      "short": "statewide",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Governor",
+          "choice": "Casey Larkin"
+        },
+        {
+          "contest": "Lieutenant Governor",
+          "choice": "Riley Moreno"
+        },
+        {
+          "contest": "Attorney General",
+          "choice": "Avery Sato"
+        },
+        {
+          "contest": "Treasurer",
+          "choice": "Quinn Halvorsen"
+        },
+        {
+          "contest": "Superintendent of Public Instruction",
+          "choice": "Emery Dube"
+        }
+      ]
+    },
+    {
+      "heading": "State measures",
+      "short": "state measures",
+      "column": "right",
+      "type": "measures",
+      "rows": [
+        {
+          "contest": "Prop 1",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 2",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 3",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 4",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 5",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 6",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 7",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 8",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 9",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 10",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 11",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 12",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 13",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 14",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 15",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 16",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 17",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 18",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 19",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 20",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 21",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 22",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 23",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 24",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 25",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 26",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 27",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 28",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 29",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 30",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 31",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 32",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 33",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 34",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 35",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 36",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 37",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 38",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 39",
+          "choice": "YES"
+        }
+      ]
+    },
+    {
+      "heading": "Judicial retention",
+      "short": "retention",
+      "column": "right",
+      "type": "retention",
+      "rule": "YES ON ALL 12",
+      "groups": [
+        {
+          "name": "Supreme Court justices",
+          "count": 3,
+          "detail": "Division breakdown: 3 justices, all retained."
+        },
+        {
+          "name": "Court of Appeal, Division 2",
+          "count": 4,
+          "detail": "Four justices, listed on the sample ballot."
+        },
+        {
+          "name": "Court of Appeal, Division 5",
+          "count": 5
+        }
+      ]
+    }
+  ]
+}
