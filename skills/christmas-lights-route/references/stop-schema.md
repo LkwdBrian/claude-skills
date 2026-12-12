@@ -11,8 +11,8 @@ The build script injects one JSON object into `assets/template.html` in place of
 | `defaultCity` | string | Used when a stop has no city |
 | `defaultState` | string | Added to route queries unless a stop sets `state` |
 | `cityOrder` | string[] | Cities in drive order. Unlisted cities go last, A to Z |
-| `mapsProvider` | `"apple"` or `"google"` | Default `apple` |
-| `maxStopsPerRoute` | number | Remaining stops sent to one route link, default 8. Final value follows issue #37 |
+| `mapsProvider` | `"apple"` | Reserved for a later provider switch. Version 1 is Apple Maps only |
+| `maxStopsPerRoute` | number | Remaining stops sent to one route link, default 8, provisional until the device test in `maps-links.md` |
 | `storageKey` | string | Key for the `localStorage` tier |
 | `stops` | Stop[] | Starting list |
 

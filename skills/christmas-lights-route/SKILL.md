@@ -48,4 +48,6 @@ The second form adds only new stops and keeps `done` flags and order. The script
 - Without them: write the HTML file and say how to open it on a phone (AirDrop or Files, then Share, then Add to Home Screen).
 - Keep the stops JSON next to the page so "add these stops" can merge later.
 
-Map link rules arrive with issue #37.
+## Map links
+
+Apple Maps only in version 1. Multi-stop routes need iOS 18.4 or macOS 15.4 or later, and each card also has a single-stop link for older systems. Say this when you deliver the page. Link formats, the stop cap and the untested device checks are in `references/maps-links.md`.
