@@ -1,0 +1,180 @@
+{
+  "title": "Ballot Cheat Sheet: Example Party Endorsements",
+  "description": "Example slate, invented contests",
+  "election_date": "November 3, 2026",
+  "zip": "00000",
+  "city": "Exampleville",
+  "sections": [
+    {
+      "heading": "Local and district",
+      "short": "local",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Riverbend School Board, Seat 2",
+          "choice": "Alex Rivera"
+        },
+        {
+          "contest": "Riverbend School Board, Seat 4",
+          "choice": "Jordan Okafor"
+        },
+        {
+          "contest": "Measure R (school repair bond)",
+          "choice": "YES"
+        },
+        {
+          "contest": "Clearwater Water District, Director",
+          "choice": "Sam Whitfield"
+        }
+      ]
+    },
+    {
+      "heading": "Federal and legislature",
+      "short": "legislative",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "U.S. Representative, District 9",
+          "choice": "Taylor Brandt"
+        },
+        {
+          "contest": "State Assembly, District 31",
+          "choice": "Morgan Ellis"
+        }
+      ]
+    },
+    {
+      "heading": "County",
+      "short": "county",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Sheriff",
+          "choice": "Chris Delgado"
+        },
+        {
+          "contest": "County Measure C (library hours)",
+          "choice": "YES"
+        }
+      ]
+    },
+    {
+      "heading": "Superior Court judges",
+      "short": "judges",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Judge, Office 12",
+          "choice": "Pat Nguyen"
+        },
+        {
+          "contest": "Judge, Office 27",
+          "choice": "Robin Castillo"
+        },
+        {
+          "contest": "Judge, Office 31",
+          "choice": "Lee Abernathy"
+        },
+        {
+          "contest": "Judge, Office 44",
+          "choice": "Dana Fairbanks"
+        }
+      ]
+    },
+    {
+      "heading": "Statewide offices",
+      "short": "statewide",
+      "column": "left",
+      "type": "contests",
+      "rows": [
+        {
+          "contest": "Governor",
+          "choice": "Casey Larkin"
+        },
+        {
+          "contest": "Lieutenant Governor",
+          "choice": "Riley Moreno"
+        },
+        {
+          "contest": "Attorney General",
+          "choice": "Avery Sato"
+        },
+        {
+          "contest": "Treasurer",
+          "choice": "Quinn Halvorsen"
+        },
+        {
+          "contest": "Superintendent of Public Instruction",
+          "choice": "Emery Dube"
+        }
+      ]
+    },
+    {
+      "heading": "State measures",
+      "short": "state measures",
+      "column": "right",
+      "type": "measures",
+      "rows": [
+        {
+          "contest": "Prop 1",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 2",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 3",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 4",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 5",
+          "choice": "YES"
+        },
+        {
+          "contest": "Prop 6",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 7",
+          "choice": "NO"
+        },
+        {
+          "contest": "Prop 8",
+          "choice": "YES"
+        }
+      ]
+    },
+    {
+      "heading": "Judicial retention",
+      "short": "retention",
+      "column": "right",
+      "type": "retention",
+      "rule": "YES ON ALL 12",
+      "groups": [
+        {
+          "name": "Supreme Court justices",
+          "count": 3,
+          "detail": "Division breakdown: 3 justices, all retained."
+        },
+        {
+          "name": "Court of Appeal, Division 2",
+          "count": 4,
+          "detail": "Four justices, listed on the sample ballot."
+        },
+        {
+          "name": "Court of Appeal, Division 5",
+          "count": 5
+        }
+      ]
+    }
+  ]
+}
