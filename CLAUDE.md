@@ -19,7 +19,8 @@ scripts/                    check-skills.sh, package.sh, install.sh
 - Descriptions say what the skill does and list explicit trigger phrases. Keep SKILL.md short and move detail into `references/` or `scripts/`.
 - Test each skill with three realistic prompts before committing. Verify any script output programmatically.
 - Skill names must not contain "claude" or "anthropic".
-- Workflow: branch, write locally, test, merge, push. Tag releases per skill as `<skill>/vX.Y.Z`.
+- Workflow: branch, write locally, test, run `scripts/check-skills.sh`, then ask before pushing or opening a pull request. A scheduled task that pre-approves this in its own prompt is the exception.
+- The maintainer merges pull requests, creates release tags per skill as `<skill>/vX.Y.Z` and closes issues. Pull requests use `Refs #N`, not `Closes #N`.
 - Backlog lives in GitHub issues. Labels: `new-skill`, `enhancement`, `bug`, `documentation`, `needs-testing`, `good first issue`.
 
 ## styleshift sync rule
