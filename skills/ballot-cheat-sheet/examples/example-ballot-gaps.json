@@ -1,0 +1,23 @@
+{
+  "title": "Ballot Cheat Sheet: Republican Party Endorsements",
+  "description": "Invented example with gaps",
+  "election_date": "Date not found",
+  "zip": "00000",
+  "city": "Sampleton",
+  "disclaimer": "Party slate, not a recommendation from Claude. Districts assumed from ZIP. Check your official sample ballot.",
+  "sections": [
+    {"heading": "Local and district", "short": "local", "column": "left", "type": "contests", "rows": [
+      {"contest": "School Board, Area 2", "choice": "No endorsement found"},
+      {"contest": "Water District Director", "choice": "Rivera or Okafor (conflict)"}
+    ]},
+    {"heading": "Statewide", "short": "statewide", "column": "left", "type": "contests", "rows": [
+      {"contest": "Governor", "choice": "Dana Example"},
+      {"contest": "Treasurer", "choice": "No endorsement found"}
+    ]},
+    {"heading": "State measures", "short": "measures", "column": "right", "type": "measures", "rows": [
+      {"contest": "Measure A", "choice": "YES"},
+      {"contest": "Measure B", "choice": "NO"},
+      {"contest": "Measure C", "choice": "No endorsement found"}
+    ]}
+  ]
+}
